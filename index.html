@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <!-- Un fichier .html n'est pas interprété par PHP : la page principale de l'application
+         est donc index.php (c'est elle qui déclare $persons, comme le demande l'énoncé).
+         Ce fichier redirige simplement vers index.php, car Apache (WAMP) sert index.html
+         en priorité quand on ouvre le dossier du projet. -->
+    <meta http-equiv="refresh" content="0; url=index.php">
+    <title>CRUD-Persons (PHP)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="page_container">
+        <p>Redirection vers <a href="index.php">index.php</a>...</p>
+    </div>
+</body>
+</html>

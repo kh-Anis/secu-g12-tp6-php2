@@ -1,0 +1,188 @@
+/* =====================================================================
+ * TP6 - PHP (part 2) : style repris du TP4 (CRUD-Persons)
+ * ===================================================================== */
+
+/* ===== Tableau ===== */
+#table_container {
+	width: 80%;
+	margin: 30px auto;
+	padding: 10px;
+	font-family: Calibri, Candara, Segoe, "Segoe UI", Optima, Arial, sans-serif;
+	font-size: 13px;
+	box-shadow: 0 0 6px rgba(0, 0, 0, 0.15);
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+th {
+	background-color: #0b7bc1;
+	color: #fff;
+	padding: 8px;
+	border: 1px solid #fff;
+}
+
+td {
+	padding: 8px;
+	border-bottom: 1px solid #ddd;
+}
+
+.col_number {
+	width: 8%;
+	text-align: center;
+}
+
+.col_text {
+	text-align: left;
+}
+
+.col_chkbox {
+	width: 8%;
+	text-align: center;
+}
+
+/* ===== Espace résumé (p1 / p3) ===== */
+#container_summary {
+	display: flex;
+	justify-content: space-between;
+	background-color: #eee;
+	padding: 8px 10px;
+	border-bottom: 1px solid #ddd;
+}
+
+#container_summary p {
+	margin: 0;
+}
+
+#p3 {
+	width: 25%;
+}
+
+/* ===== Boutons de contrôle (index.php) ===== */
+#container_btn {
+	display: flex;
+	justify-content: flex-end;
+	padding: 12px 0 4px;
+}
+
+#container_btn form {
+	margin: 0;
+}
+
+.btn-add,
+.btn-del,
+.btn-consol {
+	border: none;
+	color: #fff;
+	font-weight: bold;
+	padding: 7px 8px;
+	margin-left: 8px;
+	cursor: pointer;
+}
+
+.btn-add {
+	background-color: #16b316;
+}
+
+.btn-del {
+	background-color: #f00;
+}
+
+.btn-consol {
+	background-color: #c08b00;
+}
+
+.btn-add:hover,
+.btn-del:hover,
+.btn-consol:hover {
+	opacity: 0.85;
+}
+
+/* ===== Pages formAdd.php / formDelete.php / dataJson.php ===== */
+#page_container {
+	width: 420px;
+	margin: 40px auto;
+	padding: 20px 30px;
+	border: 3px solid #000;
+	font-family: "Times New Roman", Times, serif;
+	font-size: 17px;
+}
+
+.page_title {
+	display: inline-block;
+	margin: -20px 0 20px -30px;
+	padding: 6px 14px;
+	background-color: #000;
+	color: #fff;
+	font-family: Calibri, Arial, sans-serif;
+	font-size: 14px;
+}
+
+.form_group {
+	display: flex;
+	align-items: center;
+	margin-bottom: 18px;
+}
+
+.form_label {
+	margin-right: 6px;
+}
+
+.form_field {
+	flex: 1;
+	padding: 4px;
+	border: 1px solid #888;
+}
+
+.form_actions {
+	display: flex;
+	justify-content: center;
+	gap: 10px;
+	margin-top: 26px;
+}
+
+/* Boutons bleus Ajouter / Supprimer / Annuler / Retour */
+.btn-primary {
+	display: inline-block;
+	min-width: 90px;
+	padding: 9px 14px;
+	border: none;
+	background-color: #0b6fc1;
+	color: #fff;
+	font-family: Calibri, Arial, sans-serif;
+	font-size: 16px;
+	font-weight: bold;
+	text-align: center;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.btn-primary:hover {
+	opacity: 0.85;
+}
+
+/* JSON affiché par dataJson.php */
+#json_data {
+	white-space: pre-wrap;
+	word-break: break-word;
+	font-size: 14px;
+}
+
+/* ===== Messages ===== */
+.msg_success {
+	margin: 0 0 10px;
+	padding: 8px 10px;
+	background-color: #dff5df;
+	color: #176b17;
+}
+
+.msg_error {
+	margin: 0 0 16px;
+	padding: 8px 10px 8px 28px;
+	background-color: #fde0e0;
+	color: #a40000;
+	font-family: Calibri, Arial, sans-serif;
+	font-size: 14px;
+}
